@@ -1,2 +1,2 @@
-- *Current jumpbox-deployment: cloudfoundry/jumpbox-deployment@760ef2ac3a87b0fd41b583041f3aa2740e311113*
-- *Current bosh-deployment: cloudfoundry/bosh-deployment@5bfcab957051d12468a097ba3b7693449f805ddc*
+- *Current jumpbox-deployment: cloudfoundry/jumpbox-deployment@83c06894bcbbce33998b646241f265267916b79e*
+- *Current bosh-deployment: cloudfoundry/bosh-deployment@7bc808e761efe563c6dd1825f91aed1ee7adeeb3*
