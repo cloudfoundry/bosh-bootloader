@@ -25,8 +25,8 @@ require (
 	github.com/onsi/gomega v1.27.6
 	github.com/pmezard/go-difflib v1.0.0
 	github.com/spf13/afero v1.2.0
-	golang.org/x/crypto v0.36.0
-	golang.org/x/net v0.38.0
+	golang.org/x/crypto v0.53.0
+	golang.org/x/net v0.56.0
 	golang.org/x/oauth2 v0.32.0
 	google.golang.org/api v0.1.0
 	gopkg.in/yaml.v2 v2.4.0
@@ -72,9 +72,9 @@ require (
 	github.com/ulikunitz/xz v0.5.15 // indirect
 	github.com/vmware/govmomi v0.18.0 // indirect
 	go.opencensus.io v0.18.0 // indirect
-	golang.org/x/sys v0.31.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
-	golang.org/x/tools v0.21.1-0.20240508182429-e35e4ccd0d2d // indirect
+	golang.org/x/sys v0.46.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
+	golang.org/x/tools v0.47.0 // indirect
 	google.golang.org/appengine v1.4.0 // indirect
 	google.golang.org/genproto v0.0.0-20190201180003-4b09977fb922 // indirect
 	google.golang.org/grpc v1.17.0 // indirect
